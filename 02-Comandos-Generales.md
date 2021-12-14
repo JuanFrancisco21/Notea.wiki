@@ -1,0 +1,1 @@
+Para las personas que quieran reproducir este proyecto aportando sus propias ideas, e creado la siguiente tabla en la cual se encuentran los comando más usados durante el desarrollo de dicho proyecto.
