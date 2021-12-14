@@ -2,9 +2,16 @@ Para las personas que quieran reproducir este proyecto aportando sus propias ide
 
 |  **Comando**                                             | DESCRIPCIÓN                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ | 
-| _[Información](./01-Información-general)_       | Información general sobre el proyecto.|
-| _[Comandos](./02-Comandos-Generales)_              | Principales comandos utilizados. |
-| _[Requisitos](./03-Requisitos)_                 | Requisitos para la creación de la aplicación|
-| _[Plugin Nativos](./04-Nativo)_                 | Capacitor plugin para añadir funcionalidad a la app.| 
-| _[Manual de uso](./05-Manual-de-uso)_           | Manual de uso de la aplicación. |
-`Información`
+| _`ionic integrations enable capacitor`_                 | Habilitar Capacitor. |
+| _`npm init @capacitor/plugin`_                          | Crea un plugin capacitor base.|
+| _`ionic cap sync`_                                      | Sincroniza plugins de capacitor.|
+| _`npm install`_                                         | Instala las dependencias del package.json |
+| _`ionic serve`_                                         | Compilación de la aplicación web. |
+| _`ionic cap run android`_                               | Compilación de la aplicación en mobil. |
+| _`ionic build --prod`_                                  | Genera/actualiza la plataforma www.| 
+| _`firebase init`_                                       | Conexión del proyecto con Firebase Hosting. |
+| _`firebase deploy`_                                     | Desplegar proyecto en Firebase. |
+| _`ionic cap add android`_                               | Genera la plataforma android. |
+| _`ionic cap build --prod`_                              | Creación de la APK del proyecto. |
+| _`firebase init`_                                       | Conexión del proyecto con Firebase Hosting. |
+
