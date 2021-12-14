@@ -18,7 +18,7 @@ De acuerdo a [Android documentation](https://developer.android.com/reference/and
 </queries>
 ```
 
-[Here](https://github.com/robingenz/capacitor-plugin-demo/commit/b7dc6c6d6652be9356d354df1faeb6a40e442797) you can find an example commit.
+[Aqui](https://github.com/robingenz/capacitor-plugin-demo/commit/b7dc6c6d6652be9356d354df1faeb6a40e442797) puedes encontrar un commit de ejemplo.
 
 ## Configuración
 
