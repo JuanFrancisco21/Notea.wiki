@@ -23,7 +23,13 @@ La aplicación comienza en las siguientes pantalla:
 6. Navegar a la edición de notas (pantalla de la derecha).
 7. Reproductor de notas.
 8. Volver a la lista de notas.
-9. Editar nueva nota.
+9. Editar nota.
 
 
 ***
+
+## Traducir y Crear_Notas 
+![Login](https://github.com/JuanFrancisco21/Notea/blob/main/Wiki/traduc_crear.png)
+
+1. Botón para traducir la aplicación.
+2. Botón para crear nueva nota.
