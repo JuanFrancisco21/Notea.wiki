@@ -2,7 +2,6 @@ Estructura de la documentación:
 
 |  **TEMA**                                             | DESCRIPCIÓN                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ | 
-| _[Equipo](./01-Equipo)_                            | Información relacionada con la estructura de equipo.         |
 | _[Información General](./02-Información-general)_       | Información general sobre el proyecto y organización interna.|
 | _[Arquitectura del proyecto](./03-Arquitectura-del-proyecto)_        | Información sobre las bases de datos, modelos E-R y de casos de uso.| 
 | _[Organización de los paquetes](./04-Organización-de-paquetes)_| Información relacionada con la distribución del código.|
