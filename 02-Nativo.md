@@ -20,15 +20,15 @@ According to the [Android documentation](https://developer.android.com/reference
 
 [Here](https://github.com/robingenz/capacitor-plugin-demo/commit/b7dc6c6d6652be9356d354df1faeb6a40e442797) you can find an example commit.
 
-## Configuration
+## Configuración
 
-No configuration required for this plugin.
+No se requiere de configuración para este plugin.
 
 ## Demo
 
-A working example can be found here: [robingenz/capacitor-plugin-demo](https://github.com/robingenz/capacitor-plugin-demo)
+Ejemplo: [robingenz/capacitor-plugin-demo](https://github.com/robingenz/capacitor-plugin-demo)
 
-## Usage
+## Uso
 
 ```typescript
 import { TextToSpeech } from '@capacitor-community/text-to-speech';
