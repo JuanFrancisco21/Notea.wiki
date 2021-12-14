@@ -1,4 +1,4 @@
-*Borrar nota con confirmación
+- Borrar nota con confirmación
 • Editar nota en Modal
 • Filtrar lista con SearchBar
 • Emplear un acceso a recurso nativo (preferentemente
