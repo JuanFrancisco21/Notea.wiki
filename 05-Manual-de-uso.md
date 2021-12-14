@@ -4,7 +4,4 @@ La aplicación comienza en las siguientes pantalla:
 ![Login](https://github.com/JuanFrancisco21/Notea/blob/main/Wiki/login.png)
 
 1. sdfg
-1. sfdg
-1. sdfg
-1. sdfg
-1. sfg
+2. asdf
