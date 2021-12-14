@@ -13,5 +13,5 @@ Para las personas que quieran reproducir este proyecto aportando sus propias ide
 | _`firebase deploy`_                                     | Desplegar proyecto en Firebase. |
 | _`ionic cap add android`_                               | Genera la plataforma android. |
 | _`ionic cap build --prod`_                              | Creación de la APK del proyecto. |
-| _`firebase init`_                                       | Conexión del proyecto con Firebase Hosting. |
+| _`ionic g s services/"example" --skip-tests`_           | Creación de un servicio. |
 
