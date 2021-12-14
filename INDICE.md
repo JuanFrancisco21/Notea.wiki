@@ -2,7 +2,7 @@ Estructura de la documentación:
 
 |  **TEMA**                                             | DESCRIPCIÓN                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ | 
-| _[Información General](./01-Información-general)_       | Información general sobre el proyecto.|
+| _[Información](./01-Información-general)_       | Información general sobre el proyecto.|
 | _[Arquitectura del proyecto](./03-Arquitectura-del-proyecto)_        | Información sobre las bases de datos, modelos E-R y de casos de uso.| 
 | _[Organización de los paquetes](./04-Organización-de-paquetes)_| Información relacionada con la distribución del código.|
 | _[Puntos a destacar](./05-Puntos-a-destacar)_       | Partes del proyecto destacables, a nivel de código o de experiencia. |
