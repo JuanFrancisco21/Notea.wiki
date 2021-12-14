@@ -8,7 +8,7 @@ npx cap sync
 
 ### Android
 
-According to the [Android documentation](https://developer.android.com/reference/android/speech/tts/TextToSpeech), apps targeting **Android 11** should declare [TextToSpeech.Engine.INTENT_ACTION_TTS_SERVICE](https://developer.android.com/reference/android/speech/tts/TextToSpeech.Engine#INTENT_ACTION_TTS_SERVICE) in the queries elements of their manifest:
+De acuerdo a [Android documentation](https://developer.android.com/reference/android/speech/tts/TextToSpeech), las aplicaciones **Android 11** deben declarar [TextToSpeech.Engine.INTENT_ACTION_TTS_SERVICE](https://developer.android.com/reference/android/speech/tts/TextToSpeech.Engine#INTENT_ACTION_TTS_SERVICE) en los elementos de las querys de sus manifest:
 
 ```xml
 <queries>
