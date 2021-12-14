@@ -1,1 +1,1 @@
-![Rubrica de evaluación](https://drive.google.com/file/d/1ey_lCz-Xjq9cZ8ghG0TbrImeKXUnWCxg/view?usp=sharing)
+![Rubrica de evaluación](https://drive.google.com/file/d/1ey_lCz-Xjq9cZ8ghG0TbrImeKXUnWCxg/view?usp``=sharing)
