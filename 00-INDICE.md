@@ -7,3 +7,4 @@ Estructura de la documentación:
 | _[Plugin Nativos](./03-Nativo)_        | Capacitor plugin para añadir funcionalidad a la app.| 
 | _[Puntos a destacar](./05-Puntos-a-destacar)_       | Partes del proyecto destacables, a nivel de código o de experiencia. |
 | _[Manual de uso](./06-Manual-de-uso)_       | Manual de uso de la aplicación. |
+| _[Rubrica](./06-Rubrica-Notea)_       | Criterios a evaluar de la app. |
