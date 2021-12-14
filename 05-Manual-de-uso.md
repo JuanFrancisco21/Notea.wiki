@@ -20,7 +20,10 @@ La aplicación comienza en las siguientes pantalla:
 3. Barra de búsqueda de nota.
 4. Nota(Al pulsarla te redirige a la pantalla del centro).
 5. Navegar a la lista de notas.
-6. Navegar a la creación de notas (pantalla de la derecha).
+6. Navegar a la edición de notas (pantalla de la derecha).
 7. Reproductor de notas.
 8. Volver a la lista de notas.
-9. Crear nueva nota.
+9. Editar nueva nota.
+
+
+***
