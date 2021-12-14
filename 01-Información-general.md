@@ -1,4 +1,5 @@
-## Descripción y contexto
+<p align="center"> ## Descripción y contexto </p>
+
 ---
 Este proyecto se debe al Ciclo de Desarrollo de Aplicaciones Multiplataforma (DAM). Por parte de la asignatura de Programación multimedia y dispositivos móviles (PMDM). Esta aplicación se llama **Notea**.
 
