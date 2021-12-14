@@ -3,5 +3,8 @@ La aplicación comienza en las siguientes pantalla:
 ## Login y Registro
 ![Login](https://github.com/JuanFrancisco21/Notea/blob/main/Wiki/login.png)
 
-1. sdfg
-2. asdf
+1. Iniciar Sesion con Email y contraseña
+2. Redirección a la pantalla de registro.
+3. Registro de la app con Google.
+4. Registrar email introducido por el usuario.
+5. Volver a la pantalla de login.
