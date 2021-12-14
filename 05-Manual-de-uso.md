@@ -9,7 +9,10 @@ La aplicación comienza en las siguientes pantalla:
 4. Registrar email introducido por el usuario.
 5. Volver a la pantalla de login.
 
-## Notas Editar_Notas
+
+***
+
+## Notas Editar_Notas 
 ![Login](https://github.com/JuanFrancisco21/Notea/blob/main/Wiki/notas.png)
 
 1. Iniciar Sesion con Email y contraseña
